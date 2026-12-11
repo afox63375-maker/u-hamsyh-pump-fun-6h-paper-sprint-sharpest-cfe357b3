@@ -1,0 +1,7 @@
+kit/
+kit.tar.gz
+work/
+transcripts.tar.gz
+progress.md
+node_modules/
+*.log
